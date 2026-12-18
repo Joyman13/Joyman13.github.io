@@ -2463,7 +2463,7 @@
                 <table class="a4-table pf-body">
                     <tr class="bg-slate-100"><td colspan="2" class="font-bold">สำหรับผู้สมัครเรียน</td></tr>
                     <tr><td colspan="2" class="space-y-1.5">
-                        <div>1. ชื่อ (${esc(d.prefix)}) ${dv(d.firstName, 'min-w-[120px]')} นามสกุล ${dv(d.lastName, 'min-w-[130px]')} เลขประจำตัวประชาชน ${dv(formatNationalId(d.nationalId), 'font-mono')}</div>
+                        <div>1. ชื่อ ${esc(d.prefix)} ${dv(d.firstName, 'min-w-[120px]')} นามสกุล ${dv(d.lastName, 'min-w-[130px]')} เลขประจำตัวประชาชน ${dv(formatNationalId(d.nationalId), 'font-mono')}</div>
                         ${row(line2 ? '2. ' + line2 : '')}
                         ${row(addr ? '3. ที่อยู่ปัจจุบัน ' + addr : '')}
                         ${row(health ? '4. ' + health : '')}
