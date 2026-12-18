@@ -2418,7 +2418,7 @@
             const dobLine = V('dob') ? ` วัน/เดือน/ปีเกิด วันที่ ${dv(d.dobDay)} เดือน ${dv(d.dobMonth)} พ.ศ. ${dv(d.dobYear)}` : '';
             const line2 = [seg('race', `เชื้อชาติ ${dv(d.race)}`), seg('nationality', `สัญชาติ ${dv(d.nationality)}`), seg('religion', `ศาสนา ${dv(d.religion)}`)].filter(Boolean).join(' ') + dobLine;
             const addr = [seg('addrNo', `บ้านเลขที่ ${dv(d.addrNo)}`), seg('addrMoo', `หมู่ ${dv(d.addrMoo || '-')}`), seg('addrVillage', `บ้าน ${dv(d.addrVillage || '-')}`),
-                seg('addrSubdistrict', `ตำบล/แขวง ${dv(d.addrSubdistrict)}`), seg('addrDistrict', `อำเภอ/เขต ${dv(d.addrDistrict)}`), seg('addrProvince', `จังหวัด ${dv(d.addrProvince)}`),
+                seg('addrSubdistrict', `ตำบล/แขวง ${dv(d.addrSubdistrict)}`), seg('addrDistrict', `<br> อำเภอ/เขต ${dv(d.addrDistrict)}`), seg('addrProvince', `จังหวัด ${dv(d.addrProvince)}`),
                 seg('addrZip', `รหัสไปรษณีย์ ${dv(d.addrZip, 'font-mono')}`), seg('phone', `โทรศัพท์ ${dv(d.phone, 'font-mono')}`)].filter(Boolean).join(' ');
             const health = [seg('disease', `โรคประจำตัว ${dv(d.disease, 'min-w-[130px]')}`), seg('disability', `ความพิการ ${dv(d.disability, 'min-w-[130px]')}`)].filter(Boolean).join(' ');
             const affiliation = V('schoolAffiliation')
